@@ -1,16 +1,43 @@
-## Hi there 👋
+# 👋 Olá, eu sou o Matheus Eugênio
 
-<!--
-**matheusdutra2026/matheusdutra2026** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Análise e Desenvolvimento de Sistemas  
+💻 Em busca de estágio na área de desenvolvimento  
+🚀 Focado em me tornar Desenvolvedor Full Stack  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 Sobre mim
+Atualmente estou estudando programação e evoluindo minhas habilidades com foco em desenvolvimento web e back-end.  
+Busco minha primeira oportunidade para aplicar na prática meus conhecimentos.
+
+---
+
+## 🛠 Tecnologias
+- Java
+- JavaScript
+- Python
+- HTML & CSS
+- Git e GitHub
+
+---
+
+## 📂 Projetos
+
+### 📌 Sistema de Curso (JavaScript)
+Projeto utilizando objetos, arrays e estruturas condicionais.
+
+🔗 Link: https://github.com/gleonel/twa-1-arrays-e-objetos-js-matheusdutra2026.git
+
+---
+
+
+## 📈 Em aprendizado
+- Estruturas de dados
+- Programação orientada a objetos
+- Desenvolvimento web
+
+---
+
+## 📫 Contato
+- LinkedIn: (https://www.linkedin.com/in/matheus-silva)
+- Email: (silvmath6@gmail.com)
